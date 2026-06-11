@@ -1,0 +1,11 @@
+{
+  "maintenance": true,
+  "title": "Site is Locked",
+  "message": "Clear Marketing Agency Dues To Access The Site ",
+  "background": "#ffffff",
+  "text_color": "#111111",
+  "accent_color": "#000000",
+  "logo": "https://cdn.shopify.com/s/files/your-logo.png",
+  "countdown": false,
+  "countdown_date": "2026-12-31T23:59:59"
+}
